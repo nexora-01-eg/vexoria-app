@@ -91,14 +91,14 @@ function map() {
   const ready = state.done.length === lessons.length;
   const quizLabel = state.finished ? 'شوف نتيجتك' : state.answers.length ? 'كمّل الاختبار' : 'ابدأ الاختبار';
   return `<section class="frame narrow lobby enter" aria-labelledby="title">
-    <div class="page-top">${back('home','البداية')}<span class="tech" lang="en" dir="ltr">V / 01</span></div>
+    <div class="page-top">${back('home','رجوع للبداية')}<span class="tech" lang="en" dir="ltr">V / 01</span></div>
     <header class="room-banner glass">
       <p class="stamp tech" lang="en"><bdi>THE SYSTEM MAP</bdi></p>
       <h1 class="page-h" id="title" data-heading tabindex="-1">خريطة النظام</h1>
       <p class="map-sub">٥ دروس عملية. وفي الآخر ١٠ أسئلة.</p>
     </header>
     <div class="progress-wrap glass">
-      <div class="progress-copy"><span>الدروس اللي خلصتها</span><span class="ratio" dir="ltr">${number(state.done.length)} / ${number(lessons.length)}</span></div>
+      <div class="progress-copy"><span>الدروس اللي خلصتها</span><span class="ratio" dir="ltr">${state.done.length} / ${lessons.length}</span></div>
       ${progress(state.done.length, lessons.length, 'تقدم الدروس')}
     </div>
     <h2 class="section-h list-title">رحلتك</h2>
